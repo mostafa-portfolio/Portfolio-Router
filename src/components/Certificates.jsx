@@ -8,7 +8,7 @@ export default function Certificates(){
     console.log(Boolean(pathName))
     const certificatesHtml=certificatesData.map(certificate=>{
                         return  <div className='certificate-card ' key={certificate.id}>
-                                    <img src={certificate.imgUrl} alt="" className='certificate-img cursor-pointer'/>
+                                    {certificate.title==="McKinsey Forward Program"?(<a href="https://www.credly.com/badges/fba1f54e-4204-4fe3-b835-a58ee6f8029a/linked_in_profile"><img src={certificate.imgUrl} alt="" className='certificate-img cursor-pointer'/></a>):<img src={certificate.imgUrl} alt="" className='certificate-img cursor-pointer'/>}
                                     <date>{certificate.date}</date>
                                     <p className='white-highlight'>{certificate.title}</p>
                                     <p>{certificate.organization}</p>

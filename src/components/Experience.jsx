@@ -23,7 +23,7 @@ export default function Experience(){
                 D365 F&O Functional Consultant - Supply Chain & WMS
               </p>
               
-              <span>05/2025 — Present</span>
+              <span>04/2025 — Present</span>
 
               <p class="timeline-text">
                 <b>Core Focus</b>: Translate complex business requirements into scalable D365 F&O solutions by running functional design workshops and detailed process mapping sessions.
@@ -45,7 +45,7 @@ export default function Experience(){
                 D365 F&O Functional Consultant - Supply Chain & WMS
               </p>
 
-              <span>12/2022 — 04/2025</span>
+              <span>01/2024 — 03/2025</span>
 
               <p class="timeline-text"> - Led the full-cycle implementation of Advanced Warehouse Management to Kabbani Group Subsidiary, Namat.  </p>
               <p class="timeline-text"> - Designed and executed the implementation of Supply Chain and advanced Warehouse Management for MCS & DeepTech Oil and ROV Services. </p>               
@@ -53,13 +53,13 @@ export default function Experience(){
   
             </li>
 
-            {/* <li class="timeline-item">
+            <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">White Point</h4>
               <p class="timeline-text">
-                Process Engineer
+                Industrial Engineer - D365 Supply Chain Consultant
               </p>
-              <span>05/2022 — 09/2024</span>
+              <span>12/2022 — 01/2024</span>
               <p class="timeline-text">
                   <b>Scope & Role</b>: Led the end-to-end D365 SCM implementation, focusing heavily on Production Control, Master 
 Planning, and Inventory modules.
@@ -69,7 +69,7 @@ Planning, and Inventory modules.
 (SDD), executed Data Migration for BOMs and Routes, and successfully managed UAT and Go-Live phases. 
               </p>
 
-            </li> */}
+            </li>
 
           </ul>
 

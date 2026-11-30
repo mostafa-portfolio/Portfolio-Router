@@ -58,9 +58,9 @@ text-rendering: optimizeLegibility;
 .white-highlight{
   color: var(--white-ighlight);
 }
-.cursor-pointer{
+/* .cursor-pointer{
   cursor: pointer;
-}
+} */
 
 
 
