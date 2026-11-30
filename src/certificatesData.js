@@ -6,7 +6,7 @@ import frontedImg from '/src/assets/FrontendCareer.jpg'
 import lSS from '/src/assets/LSS.jpg'
 import fo from '/src/assets/Dynamics.png'
 import uadcity from '/src/assets/udacity.jpg'
-import toefl from '/src/assets/toefl.png'
+import toefl from '/src/assets/TOEFL.webp'
 
 export default [
   { imgUrl:fo, date:"Sep, 2026", title: "Dynamics 365 Functional Consultant - MB330" , organization:"Microsoft" ,  id:1},
